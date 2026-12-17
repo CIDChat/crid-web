@@ -1,4 +1,16 @@
-# Welcome to your Lovable project
+# CRID Web — CryptoTongue Messenger
+
+Decentralized messaging web application prototype using wallet identity.
+
+Vite / React messaging interface prototype. No claim of audited end-to-end encryption or production security.
+
+Published interface: https://cidchat.github.io/crid-web/
+
+Repository: https://github.com/CIDChat/crid-web
+
+## Existing project integration and development instructions
+
+### Lovable project integration
 
 ## Project info
 
